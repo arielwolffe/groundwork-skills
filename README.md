@@ -3,7 +3,7 @@
 **Do the groundwork, then let the agent build.**
 
 > 📖 **Start with the story:** [How I stop AI agents losing the plot: my
-> spec-driven flow](articles/losing-the-plot.md). It explains why this
+> spec-driven flow](https://github.com/arielwolffe/arielwolffe/blob/main/articles/losing-the-plot.md). It explains why this
 > exists, and walks through it on the example. This README is the reference.
 
 Agent Skills for spec-first development with coding agents. You settle what to
@@ -169,7 +169,6 @@ Things to keep, because the workflow depends on them:
 │   ├── generate-tasks/ #   references/task-format.md
 │   └── implement-task/
 ├── example/            # a worked example for a made-up app
-├── articles/           # the article that tells the story behind this repo
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
 └── LICENSE             # CC BY 4.0
