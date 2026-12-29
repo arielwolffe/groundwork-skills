@@ -16,13 +16,12 @@ example/
     └── book-loans/
         ├── spec.md
         ├── plan.md
-        ├── tasks.md
-        └── files.md
+        └── tasks.md
 ```
 
 ## How it got here
 
-1. **Merge request 1: docs only.** The spec interview produced the four files,
+1. **Merge request 1: docs only.** The spec interview produced the three docs,
    with every task in Backlog. The team reviewed the spec and the plan before
    any code was written.
 2. **Merge request 2: the first task.** The loans table and create/close
@@ -38,8 +37,7 @@ picked up until product answers it.
 
 - The spec's single feature-wide `Goal:` compared with the narrower Goal on
   each task. Each task Goal has its own whitelist, and all four constraints.
-- `files.md`: files the plan names have no marker, `getBook.ts` was found by
-  scanning (`# inferred`), and unbuilt files are `_(planned)_`.
+- Unbuilt files are marked `_(planned)_` wherever a doc names them.
 - The Key decisions table: the database constraint that stops a double click
   creating two loans.
 - A blocked task, and the open question blocking it.

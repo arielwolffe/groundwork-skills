@@ -1,6 +1,6 @@
 ---
 name: implement-task
-description: Implements the next backlog task (or a named one) from docs/<feature>/tasks.md. It checks for blocking open questions, proposes a plan and waits for approval, writes the code, runs lint, the tests, and the task's Goal proof, then updates tasks.md, files.md, and spec.md. Use when the user asks to implement, build, pick up, start, or continue the next task for a feature.
+description: Implements the next backlog task (or a named one) from docs/<feature>/tasks.md. It checks for blocking open questions, proposes a plan and waits for approval, writes the code, runs lint, the tests, and the task's Goal proof, then updates tasks.md and spec.md. Use when the user asks to implement, build, pick up, start, or continue the next task for a feature.
 license: CC-BY-4.0
 compatibility: Needs git. Uses the lint and test commands from the repo's AGENTS.md (Project conventions).
 metadata:
@@ -17,7 +17,7 @@ A feature name and, optionally, a description of the task to pick.
 
 ## Steps
 
-1. **Read** `docs/<feature>/spec.md`, `plan.md`, `tasks.md`, and `files.md`.
+1. **Read** `docs/<feature>/spec.md`, `plan.md`, and `tasks.md`.
    If any is missing, stop and suggest the `feature-spec` skill.
 2. **Select** the first unchecked Backlog item, or the closest match to the
    user's description. If the Backlog is empty, say so and stop.
@@ -52,8 +52,7 @@ A feature name and, optionally, a description of the task to pick.
    pass that matched zero tests or files proves nothing.
 7. **Update the docs:**
    - `tasks.md`: move the task to **Completed** (`[ ]` → `[x]`), and keep its
-     full detail block,
-   - `files.md`: add new files, and remove `_(planned)_` from any you created,
+     full detail block, and remove `_(planned)_` from any file you created,
    - `spec.md`: if the behaviour now differs from what it says, update it,
      and bump `Last updated:` using `date +%F`.
 8. **Summarise:**
@@ -70,14 +69,9 @@ A feature name and, optionally, a description of the task to pick.
 
    Docs updated:
    - tasks.md: moved to Completed
-   - files.md: <changes>
 
    Ready for review.
    ```
-
-9. **Feedback.** If the user corrected you during the run, ask in one sentence
-   whether to save the correction as a rule (the `capture-feedback` skill). If
-   they didn't, don't ask.
 
 ## If the task is bigger than expected
 

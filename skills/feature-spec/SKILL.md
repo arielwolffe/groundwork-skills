@@ -1,6 +1,6 @@
 ---
 name: feature-spec
-description: Starts a new feature by interviewing the user one section at a time and writing docs/<feature>/spec.md and plan.md, plus empty tasks.md and files.md, from templates. Can pre-fill the product sections from a brief, PRD, issue, or design doc. Use when the user wants to spec, scope, define, or plan a new feature, or change an existing feature's behaviour, before any code is written.
+description: Starts a new feature by interviewing the user one section at a time and writing docs/<feature>/spec.md and plan.md, plus an empty tasks.md, from templates. Can pre-fill the product sections from a brief, PRD, issue, or design doc. Use when the user wants to spec, scope, define, or plan a new feature, or change an existing feature's behaviour, before any code is written.
 license: CC-BY-4.0
 compatibility: Needs git and a shell with `date`. Works with any agent that supports Agent Skills.
 metadata:
@@ -21,8 +21,8 @@ Never start implementing during this skill.
 ## Setup
 
 1. Check whether an existing feature already owns this capability. Search
-   `docs/*/spec.md` for the affected screens, endpoints, and data, and check
-   which `docs/*/files.md` lists the files you'd touch.
+   `docs/*/spec.md` for the affected screens, endpoints, and data, and search
+   `docs/*/` for the paths of the files you'd touch.
    - If it extends an existing feature, update that feature's docs instead,
      and stop creating new ones.
    - If it builds on one, link that feature's spec from the new Overview.
@@ -32,12 +32,11 @@ Never start implementing during this skill.
 3. Ask the user for the owner handle. Suggest one from `git config
    user.email`. Get the date by running `date +%F`, and never write a relative
    or guessed date.
-4. Create `docs/<feature-name>/` with four files copied from this skill's
+4. Create `docs/<feature-name>/` with three files copied from this skill's
    templates:
    - [assets/spec.md](assets/spec.md)
    - [assets/plan.md](assets/plan.md)
    - [assets/tasks.md](assets/tasks.md)
-   - [assets/files.md](assets/files.md)
 
    Fill in `Owners:`, `Created:`, and `Last updated:`. Fill in the `Source:`
    line if there's a brief, and delete it if there isn't.

@@ -10,7 +10,7 @@ work. It's made up, like the rest of the example.
 **User:** implement the next book-loans task
 
 **Agent:** The next Backlog item is **Build the "Lend this book" dialog**.
-I've read the spec, plan, tasks, and files. No open questions affect it.
+I've read the spec, plan, and tasks. No open questions affect it.
 
 > **Plan**
 >
@@ -51,8 +51,6 @@ _… implementation …_
 > - `git status`: only the four whitelisted files changed
 > - `npm test`: pass
 >
-> **Docs updated:** `tasks.md` (moved to Completed), `files.md` (added
-> `LendBookDialog.tsx` and its test).
+> **Docs updated:** `tasks.md` (moved to Completed).
 >
-> Ready for review. You corrected me to reuse `Dialog`. Want me to save "Use
-> the components in `web/src/ui/` before building new ones" as a rule?
+> Ready for review.
