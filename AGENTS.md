@@ -51,8 +51,7 @@ docs/
 └── <feature-name>/
     ├── spec.md          # definition layer: what, and how we'll know it's done
     ├── plan.md          # decision layer: how, and why that way
-    ├── tasks.md         # work layer: in progress, backlog, completed
-    └── files.md         # reality anchor: the source files this feature owns
+    └── tasks.md         # work layer: in progress, backlog, completed
 ```
 
 - One feature gets one folder, not one folder per capability inside it.
@@ -70,16 +69,16 @@ docs/
 - **Real dates only.** Every date you write is the real `YYYY-MM-DD` from
   `date +%F`. Never write "today", "recently", or a guessed date.
 - **`Last updated:` tracks the spec.** Bump it when you edit `spec.md`, but not
-  for `tasks.md` or `files.md` changes. Never touch `Created:`.
+  for `tasks.md` changes. Never touch `Created:`.
 - **Paths must resolve.** Every backticked path in a doc points at a file that
   exists, or is marked `_(planned)_` on the same line. Assets (images, PDFs)
   must be committed. They have no `_(planned)_` exemption.
 - **Touch a doc, own its paths.** When you edit a doc, fix any broken
   references in it.
-- **Reactive `files.md`.** When you create or change a source file, check
-  which `docs/*/files.md` lists it. That tells you which feature you're
-  working in. If a new file belongs to a feature, but it's ambiguous which one,
-  ask, then add it. Skip general config, CI, and shared infrastructure.
+- **Know which feature you're in.** When you create or change a source file,
+  search `docs/*/` for its path (task `Files:` lines, spec, and plan). That
+  tells you which feature you're working in. If it's ambiguous, ask. Skip
+  general config, CI, and shared infrastructure.
 - **When unsure, it's Backlog.** Mark a task Completed only when there's clear
   evidence: working code, passing tests, or explicit confirmation.
 - **Don't update docs speculatively.** Only record what's actually built.
@@ -105,8 +104,6 @@ docs/
 | `feature-spec` | starting or changing a feature: interview, then spec and plan |
 | `generate-tasks` | the spec and plan are approved, and you need a backlog |
 | `implement-task` | picking up the next task |
-| `capture-feedback` | the user corrects you, or asks you to remember something |
-| `feature-status` | the user asks what's in progress or what's next |
 
 If your tool doesn't load skills, read `skills/<name>/SKILL.md` and follow it.
 
@@ -122,4 +119,4 @@ that apply to everyone get added here.
 - **Preferred patterns:** <which existing code to copy, e.g. "new screens
   follow `src/settings/`">
 - **Legacy patterns:** <what not to copy, even if it's nearby>
-- **Rules learned:** <one bullet per captured correction>
+- **Rules learned:** <one bullet per correction worth keeping>
